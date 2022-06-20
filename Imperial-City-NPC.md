@@ -3,3 +3,5 @@
 [Kurt](https://github.com/highlyprofessionalscum/darkheresy/wiki/Kurt)
 
 [Coin Guard](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
+
+[Father Westwood]
