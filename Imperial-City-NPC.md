@@ -1,3 +1,5 @@
 [Constantin-d'Orsay](https://github.com/highlyprofessionalscum/darkheresy/wiki/Constantin-d'Orsay)
+
 [Kurt](https://github.com/highlyprofessionalscum/darkheresy/wiki/Kurt)
-Coin Guard
+
+[Coin Guard](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
