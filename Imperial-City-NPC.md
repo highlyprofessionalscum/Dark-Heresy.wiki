@@ -4,4 +4,4 @@
 
 [Coin Guard](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
 
-[Father Westwood]
+[Father Westwood](https://github.com/highlyprofessionalscum/darkheresy/wiki/Father-Westwood)
