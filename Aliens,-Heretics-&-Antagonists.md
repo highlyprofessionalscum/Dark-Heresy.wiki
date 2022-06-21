@@ -1,7 +1,7 @@
 # Aliens, Heretics & Antagonists
 
 ### Man Of Iron
-Торговец археотеком
+Скромный торговец археотеком
 ### Genestealer Cults
 ### Tyranids
 ### Tyrant Star
