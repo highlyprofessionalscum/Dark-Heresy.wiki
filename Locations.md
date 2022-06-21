@@ -5,6 +5,6 @@ Capital City
 
 Where the Machines Wait
 
-Deathwatch Fortress Monastery
+[Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
 
 Oasis of Knowledge
