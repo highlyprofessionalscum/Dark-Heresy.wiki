@@ -14,8 +14,8 @@ Librarian Raven Guard
 
 Sergeant (Captain Inner Circle)
 
-Assault Marine 
+Assault Marine (Inner Circle)
 
-Devastator Marine
+Devastator Marine (Inner Circle)
 
-Apotecarion Marine
+Apotecarion Marine (Inner Circle)
