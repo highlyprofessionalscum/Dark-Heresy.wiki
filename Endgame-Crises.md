@@ -1,4 +1,4 @@
-# Endgame Crisises
+# Endgame Crises
 
 ### Затягивание в варп
 ### Нашествие Тиранид
