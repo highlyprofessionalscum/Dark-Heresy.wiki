@@ -12,7 +12,7 @@ Librarian Raven Guard
 
 ### Dark Angels
 
-Captain ()
+Sergeant (Captain Inner Circle)
 
 Assault Marine 
 
