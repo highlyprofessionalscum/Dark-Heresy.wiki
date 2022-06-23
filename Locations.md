@@ -8,3 +8,5 @@
 [Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
 
 Oasis of Knowledge
+
+Desert of Ignorance
