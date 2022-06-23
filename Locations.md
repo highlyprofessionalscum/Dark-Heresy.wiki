@@ -3,7 +3,7 @@
 
 [Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
 
-Where the Machines Wait
+[Where the Machines Wait](https://github.com/highlyprofessionalscum/darkheresy/wiki/Where-the-Machines-Wait)
 
 [Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
 
