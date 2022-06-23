@@ -1,4 +1,4 @@
-[Capital City] (https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
+[Capital City](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
 
 
 [Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
