@@ -5,3 +5,6 @@
 [Coin Guard](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
 
 [Father Westwood](https://github.com/highlyprofessionalscum/darkheresy/wiki/Father-Westwood)
+
+[Нахуагава](https://github.com/highlyprofessionalscum/darkheresy/wiki/Nahuagava)
+
