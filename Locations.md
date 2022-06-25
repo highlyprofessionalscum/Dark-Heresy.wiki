@@ -11,4 +11,4 @@ Oasis of Knowledge
 
 Desert of Ignorance
 
-[Spear of Destiny] (https://github.com/highlyprofessionalscum/darkheresy/wiki/Spear-of-Destiny)
+[Spear of Destiny](https://github.com/highlyprofessionalscum/darkheresy/wiki/Spear-of-Destiny)
