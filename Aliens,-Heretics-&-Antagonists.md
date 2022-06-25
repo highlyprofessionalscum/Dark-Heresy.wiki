@@ -8,4 +8,8 @@
 ### Tyranids
 ### Tyrant Star
 ### Fallens
+### Haarlock Legasy
+Erasmus Haarlock 
+
+Glided Widow
 
