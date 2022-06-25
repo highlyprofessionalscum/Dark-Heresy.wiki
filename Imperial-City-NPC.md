@@ -8,3 +8,5 @@
 
 [Нахуагава](https://github.com/highlyprofessionalscum/darkheresy/wiki/Nahuagava)
 
+[Эльспет Хаарлок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Elspeth-Haarlock)
+
