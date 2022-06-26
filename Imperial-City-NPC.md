@@ -10,3 +10,6 @@
 
 [Эльспет Хаарлок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Elspeth-Haarlock)
 
+### Rogue Traders
+[Vladimir Haarlock](https://github.com/highlyprofessionalscum/darkheresy/wiki/Rogue-Traders)
+
