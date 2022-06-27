@@ -1,5 +1,8 @@
 [Столица](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
+
 [Лагерь крестового похода](https://github.com/highlyprofessionalscum/darkheresy/wiki/Crusade-Camp)
+
+[Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
 
 
 [Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
