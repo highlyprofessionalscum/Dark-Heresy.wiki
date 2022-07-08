@@ -5,6 +5,8 @@
 [Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
 
 
+[Romantically Apocalyptic](https://github.com/highlyprofessionalscum/darkheresy/wiki/romantically-apocalyptic)
+
 [Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
 
 [Where the Machines Wait](https://github.com/highlyprofessionalscum/darkheresy/wiki/Where-the-Machines-Wait)
