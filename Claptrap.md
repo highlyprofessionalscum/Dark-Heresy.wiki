@@ -6,4 +6,5 @@ Claptrap is a CL4P-TP general purpose robot manufactured
 
 ### Хабар
 Измеритель гравитации - камень на веревке
+
 Определитель погоды - камень на веревке
