@@ -1,4 +1,4 @@
 # Adeptus mechanicus
 
 ## NPC
-Слаптрап 
+[Claptrap](https://github.com/highlyprofessionalscum/darkheresy/wiki/Claptrap)
