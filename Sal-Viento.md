@@ -4,4 +4,8 @@ Cold is the void
 
 [Золотые корабли](https://github.com/highlyprofessionalscum/darkheresy/wiki/Golden-ship)
 
+
+Aegir 
+
+
 Первый Кто Говорит
