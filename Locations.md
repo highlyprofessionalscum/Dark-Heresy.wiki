@@ -18,3 +18,5 @@ Oasis of Knowledge
 Desert of Ignorance
 
 [Spear of Destiny](https://github.com/highlyprofessionalscum/darkheresy/wiki/Spear-of-Destiny)
+
+[Адептус Механикус] https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus
