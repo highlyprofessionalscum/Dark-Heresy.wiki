@@ -3,7 +3,7 @@
 ### Ктулху
 ?????
 ### Man Of Iron
-Скромный торговец археотеком
+Scarlet King, Золотая нара, Скромный торговец археотеком
 ### Genestealer Cults
 ### Tyranids
 ### Tyrant Star
