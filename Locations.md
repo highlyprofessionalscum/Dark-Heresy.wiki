@@ -8,6 +8,8 @@
 
 [Адептус Механикус](https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus)
 
+[Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
+
 ***
 **Иберия**
 
@@ -27,18 +29,13 @@ Stultifera Navis (Корабль)
 
 10 Оазисов
 
-***
-[Romantically Apocalyptic](https://github.com/highlyprofessionalscum/darkheresy/wiki/romantically-apocalyptic)
-
-
-
-[Where the Machines Wait](https://github.com/highlyprofessionalscum/darkheresy/wiki/Where-the-Machines-Wait)
-
-[Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
-
 Oasis of Knowledge
 
 Desert of Ignorance
 
+***
+
+[Romantically Apocalyptic](https://github.com/highlyprofessionalscum/darkheresy/wiki/romantically-apocalyptic)
+[Where the Machines Wait](https://github.com/highlyprofessionalscum/darkheresy/wiki/Where-the-Machines-Wait)
 [Spear of Destiny](https://github.com/highlyprofessionalscum/darkheresy/wiki/Spear-of-Destiny)
 
