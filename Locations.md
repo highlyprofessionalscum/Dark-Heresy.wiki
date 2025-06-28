@@ -1,13 +1,23 @@
+**Империум**
 [Столица](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
 
 [Лагерь крестового похода](https://github.com/highlyprofessionalscum/darkheresy/wiki/Crusade-Camp)
 
 [Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
 
+[Адептус Механикус] https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus
 
+***
+**Sal Viento**
+[Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
+***
+**Пустоши**
+10 Оазисов
+
+***
 [Romantically Apocalyptic](https://github.com/highlyprofessionalscum/darkheresy/wiki/romantically-apocalyptic)
 
-[Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
+
 
 [Where the Machines Wait](https://github.com/highlyprofessionalscum/darkheresy/wiki/Where-the-Machines-Wait)
 
@@ -19,4 +29,3 @@ Desert of Ignorance
 
 [Spear of Destiny](https://github.com/highlyprofessionalscum/darkheresy/wiki/Spear-of-Destiny)
 
-[Адептус Механикус] https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus
