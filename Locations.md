@@ -2,7 +2,7 @@
 
 [Столица](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
 
-[Беззаконие](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
+[Беззаконие](https://github.com/highlyprofessionalscum/Dark-Heresy-/wiki/%D0%91%D0%B5%D0%B7%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B8%D0%B5)
 
 [Лагерь крестового похода](https://github.com/highlyprofessionalscum/darkheresy/wiki/Crusade-Camp)
 
