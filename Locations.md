@@ -17,6 +17,7 @@
 
 Stultifera Navis (Корабль)
 
+NPC
 
 ***
 
