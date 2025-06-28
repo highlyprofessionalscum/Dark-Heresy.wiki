@@ -6,11 +6,16 @@
 
 [Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
 
-[Адептус Механикус] (https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus)
+[Адептус Механикус](https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus)
 
 ***
-**Sal Viento**
-[Sal Viento](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
+**Иберия**
+
+[Сал Виенто](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
+Маяк
+Stultifera Navis (Корабль)
+
+
 ***
 **Пустоши**
 10 Оазисов
