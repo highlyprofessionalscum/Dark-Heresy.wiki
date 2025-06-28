@@ -27,7 +27,7 @@ Stultifera Navis (Корабль)
 
 **Пустоши**
 
-(10 Оазисов) [https://github.com/highlyprofessionalscum/rpg/wiki/10-%D0%9E%D0%B0%D0%B7%D0%B8%D1%81%D0%BE%D0%B2]
+[10 Оазисов] (https://github.com/highlyprofessionalscum/rpg/wiki/10-%D0%9E%D0%B0%D0%B7%D0%B8%D1%81%D0%BE%D0%B2)
 
 Oasis of Knowledge
 
