@@ -4,6 +4,10 @@
 
 [Беззаконие](https://github.com/highlyprofessionalscum/Dark-Heresy-/wiki/%D0%91%D0%B5%D0%B7%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B8%D0%B5)
 
+[Имперцы](https://github.com/highlyprofessionalscum/darkheresy/wiki/Imperial-City-NPC)
+
+
+
 [Лагерь крестового похода](https://github.com/highlyprofessionalscum/darkheresy/wiki/Crusade-Camp)
 
 [Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
@@ -11,6 +15,8 @@
 [Адептус Механикус](https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus)
 
 [Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
+
+
 
 ***
 **Иберия Лавкрафт + Arknigths**
