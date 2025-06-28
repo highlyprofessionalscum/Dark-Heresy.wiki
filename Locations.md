@@ -1,4 +1,4 @@
-**Империум**
+**Империум Dishonored/BloodBorne**
 
 [Столица](https://github.com/highlyprofessionalscum/darkheresy/wiki/Capital-City)
 
@@ -11,7 +11,7 @@
 [Deathwatch Fortress Monastery](https://github.com/highlyprofessionalscum/darkheresy/wiki/Deathwatch-Fortress-Monastery)
 
 ***
-**Иберия**
+**Иберия Лавкрафт + Arknigths**
 
 [Сал Виенто](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
 
@@ -25,7 +25,7 @@ Stultifera Navis (Корабль)
 
 ***
 
-**Пустоши**
+**Пустоши Mad Max + Hard West**
 
 [10 Оазисов] (https://github.com/highlyprofessionalscum/rpg/wiki/10-%D0%9E%D0%B0%D0%B7%D0%B8%D1%81%D0%BE%D0%B2)
 
