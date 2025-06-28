@@ -13,7 +13,9 @@
 
 [Сал Виенто](https://github.com/highlyprofessionalscum/darkheresy/wiki/Sal-Viento)
 
-Маяк
+Gran Faro
+
+Маяк Eye of Iberia
 
 Stultifera Navis (Корабль)
 
