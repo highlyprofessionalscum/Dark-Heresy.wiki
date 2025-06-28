@@ -5,7 +5,7 @@
 
 [Шахтерский городок](https://github.com/highlyprofessionalscum/darkheresy/wiki/Mine-Camp)
 
-[Адептус Механикус] https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus
+[Адептус Механикус] (https://github.com/highlyprofessionalscum/darkheresy/wiki/Adeptus-mechanicus)
 
 ***
 **Sal Viento**
