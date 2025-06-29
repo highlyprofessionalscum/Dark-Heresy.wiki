@@ -1,6 +1,4 @@
-Welcome to the darkheresy wiki!
-
-Стили:
+# Стили:
 
 Империум - BloodBorne, Dishonored
 
