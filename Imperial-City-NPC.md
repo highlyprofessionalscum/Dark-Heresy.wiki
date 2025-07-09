@@ -1,4 +1,7 @@
 ### Нобили
+Сто Семей
+
+### Нобили
 [Constantin-d'Orsay](https://github.com/highlyprofessionalscum/darkheresy/wiki/Constantin-d'Orsay)
 
 Alexander-d'Orsay
