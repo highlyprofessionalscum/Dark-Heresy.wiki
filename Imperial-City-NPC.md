@@ -18,3 +18,5 @@
 
 ### Coin Guards
 [Coin Guard](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
+
+Маргарита Мухоловка
