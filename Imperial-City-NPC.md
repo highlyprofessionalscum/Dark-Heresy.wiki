@@ -1,5 +1,6 @@
 ### Нобили
 [Constantin-d'Orsay](https://github.com/highlyprofessionalscum/darkheresy/wiki/Constantin-d'Orsay)
+
 Alexander-d'Orsay
 
 [Курт](https://github.com/highlyprofessionalscum/darkheresy/wiki/Kurt)
