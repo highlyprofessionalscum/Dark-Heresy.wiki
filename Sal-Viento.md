@@ -6,6 +6,7 @@ Sal Viento![sal vient](https://sun9-east.userapi.com/sun9-75/s/v1/ig2/m_8IfWsYko
 
 Cold is the void
 
+[NPC](https://github.com/highlyprofessionalscum/Dark-Heresy/wiki/%D0%98%D0%B1%D0%B5%D1%80%D0%B8%D1%8F-NPC)
 [Золотые корабли](https://github.com/highlyprofessionalscum/darkheresy/wiki/Golden-ship)
 
 
