@@ -24,4 +24,4 @@ Alexander-d'Orsay
 ### Монетная Стража 
 [Монетная Стража](https://github.com/highlyprofessionalscum/darkheresy/wiki/Coin-Guard)
 
-Маргарита Мухоловка
+Шерифф Маргарита Мухоловка
