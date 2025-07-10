@@ -1,4 +1,7 @@
 ### Ægir
+**Abyssal Hunters**
+_Aside from their unimaginable strength and stamina, all known Abyssal Hunters possess white hair and red eyes_
+
 Гладия
 
 Skadi
@@ -7,6 +10,7 @@ Specter
 
 Specter the Unchained / Laurentina
 
+### Ægir
 Alfonso Капитан Sulfiterra Navis
 
 Garcia Первый помощник Sulfiterra Navis
@@ -22,6 +26,7 @@ Amaia Библиотекарь
 Mizuki 
 
 ### Seaborn
+_Non-human lifeforms born of the ocean, initiators of the Profound Silence. They have a very short evolutionary cycle to deal with hostile creatures and the environment. To this day, they continue to threaten Ægir and the coasts of Iberia_
 
 The Endspeaker
 
