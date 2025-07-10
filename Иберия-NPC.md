@@ -5,18 +5,27 @@ Skadi
 
 Specter
 
-Specter the Unchained
+Specter the Unchained / Laurentina
 
 Alfonso Капитан Sulfiterra Navis
 
 Garcia Первый помощник Sulfiterra Navis
 
 ### Церковь Глубин
+
+Цицерон 
+
 Епископ Квинтис 
 
 Amaia Библиотекарь
 
 Mizuki 
+
+### Seaborn
+
+The Endspeaker
+
+Первый, кто говорит
 
 ### Левиафаны
 
