@@ -2,7 +2,7 @@
 
 Империум - BloodBorne, Dishonored
 
-XXX - Hard West + Fallout
+Serenity Falls - Hard West + Fallout
 
 10 Оазисов + Пустоши - Mad Max
 
