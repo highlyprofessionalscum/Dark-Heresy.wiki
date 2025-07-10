@@ -1,10 +1,5 @@
 Serenity Falls
 
 
-### NPC
+[NPC](https://github.com/highlyprofessionalscum/Dark-Heresy/wiki/Serenity-Falls-NPC)
 
-Рене Петрикор, Дедушка
-
-Кику
-
-C.L.E.O. человек железа
