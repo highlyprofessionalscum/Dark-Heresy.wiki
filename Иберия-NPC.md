@@ -22,6 +22,7 @@ Breogan
 ### Иберийцы
 
 Saint Carmen
+_The last surviving Saint of Iberia, living well past mortal life expectancy. His longevity came at a price, but he will hunt Iberia's enemies for as long as the flame of his life still burns._
 
 ### Церковь Глубин
 
