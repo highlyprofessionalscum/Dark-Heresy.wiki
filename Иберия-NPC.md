@@ -1,5 +1,6 @@
 ### Ægir
 **Abyssal Hunters**
+
 _Aside from their unimaginable strength and stamina, all known Abyssal Hunters possess white hair and red eyes_
 
 Гладия
@@ -11,6 +12,7 @@ Specter
 Specter the Unchained / Laurentina
 
 ### Ægir
+
 Alfonso Капитан Sulfiterra Navis
 
 Garcia Первый помощник Sulfiterra Navis
