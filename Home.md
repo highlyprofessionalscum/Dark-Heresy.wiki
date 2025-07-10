@@ -4,7 +4,7 @@
 
 Serenity Falls - Hard West + Fallout
 
-10 Оазисов + Пустоши - Mad Max
+10 Оазисов - Пустоши + Mad Max
 
 Sal Viento - Лавкрафт + Arknights
 
